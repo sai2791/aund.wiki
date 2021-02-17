@@ -5,3 +5,4 @@ infofmt sj
 beebem /Users/steveinglis/documents/aund/econet.cfg
 pwfile /Users/steveinglis/documents/aund/FSDir/passwd
 lib /LIBRARY
+fsstation 254
