@@ -1,1 +1,15 @@
 Welcome to the aund wiki!
+
+I've built and tested aund on a raspberry pi and on a Intel Mac. I've run beebem clients on Windows and Mac and it seems fine.
+
+##Build
+from the main directory type 
+./configure
+
+then type make
+
+You can then run the server as a foreground or background process.
+
+sudo ./aund &
+
+The program needs to be run with root privileges to create sockets.
