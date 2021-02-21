@@ -3,7 +3,8 @@ Welcome to the aund wiki!
 I've built and tested aund on a raspberry pi and on a Intel Mac. I've run beebem clients on Windows and Mac and it seems fine.
 
 ##Build
-from the main directory type 
+from the main directory type
+sh ./bootstrap.sh 
 ./configure
 
 then type make
