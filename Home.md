@@ -4,7 +4,8 @@ I've built and tested aund on a raspberry pi and on a Intel Mac. I've run beebem
 
 ##Build
 from the main directory type
-sh ./bootstrap.sh 
+sh ./bootstrap.sh
+ 
 ./configure
 
 then type make
